@@ -1,6 +1,6 @@
 ```
 /*
-    The following animation names were extracted from version 8.0.1.25902:
+    The following animation names were extracted from version 8.0.1.26476:
 */
 
 /*    0 */ "Stand",
@@ -1329,4 +1329,24 @@
 /* 1323 */ "FlyCombatAbilityDualWield01",
 /* 1324 */ "WACradle01",
 /* 1325 */ "FlyWACradle01",
+/* 1326 */ "LocSummon",
+/* 1327 */ "FlyLocSummon",
+/* 1328 */ "LoadWeapon",
+/* 1329 */ "FlyLoadWeapon",
+/* 1330 */ "ArtOffLoop",
+/* 1331 */ "FlyArtOffLoop",
+/* 1332 */ "WADead01",
+/* 1333 */ "FlyWADead01",
+/* 1334 */ "WADead02",
+/* 1335 */ "FlyWADead02",
+/* 1336 */ "WADead03",
+/* 1337 */ "FlyWADead03",
+/* 1338 */ "WADead04",
+/* 1339 */ "FlyWADead04",
+/* 1340 */ "WADead05",
+/* 1341 */ "FlyWADead05",
+/* 1342 */ "WADead06",
+/* 1343 */ "FlyWADead06",
+/* 1344 */ "WADead07",
+/* 1345 */ "FlyWADead07",
 ```
